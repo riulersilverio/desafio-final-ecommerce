@@ -1,0 +1,14 @@
+# Ambiente virtual
+.venv/
+
+# Banco de dados gerado e relatórios exportados
+data/loja.db
+data/*.csv
+
+# Python
+__pycache__/
+*.pyc
+
+# Editor / SO
+.vscode/
+.DS_Store

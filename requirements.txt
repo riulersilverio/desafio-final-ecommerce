@@ -1,0 +1,6 @@
+# Este projeto usa apenas a biblioteca padrão do Python (sqlite3, csv).
+# Nenhuma dependência externa é necessária para rodar a aplicação.
+#
+# Caso bônus futuros sejam adicionados, dependências entrariam aqui, por exemplo:
+# matplotlib
+# pytest
